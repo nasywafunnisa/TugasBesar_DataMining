@@ -107,7 +107,3 @@ Model pembanding dan metode evaluasi mengikuti implementasi yang terdapat pada n
 ## Referensi
 
 Chen, S. (2015). *Beijing PM2.5* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5JS49
-
-## Catatan
-
-Repositori ini digunakan sebagai dokumentasi kode dan dataset untuk tugas besar mata kuliah Data Mining. Notebook merupakan berkas utama yang memuat proses analisis dan pemodelan proyek.
